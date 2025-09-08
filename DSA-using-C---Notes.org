@@ -1,0 +1,148 @@
+* C++ Basics – 1
+
+** Introduction
+- C++ is a high-performance, general-purpose programming language.  
+- Extends **C** with Object-Oriented Programming (OOP) features.  
+- Used in:
+  - Game Development
+  - System Programming
+  - Embedded Systems
+  - Competitive Programming
+- Popular in interviews due to **efficiency** and **control over resources**.
+
+** Basic Syntax
+#+BEGIN_SRC cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello World" << endl;
+    return 0;
+}
+#+END_SRC
+
+- `#include <iostream>` → Input/output support (cin, cout).  
+- `int main()` → Program entry point.  
+- `return 0;` → Successful execution.  
+- `;` → End of statement.  
+- `{}` → Block scope.  
+- `endl` → New line.  
+- `using namespace std;` → Avoid `std::` prefix.  
+- `#include <bits/stdc++.h>` → Includes all standard libs (competitive programming).  
+
+** Comments
+- Single-line:
+#+BEGIN_SRC cpp
+// This is a comment
+#+END_SRC
+
+- Multi-line:
+#+BEGIN_SRC cpp
+/* This is
+   a multi-line
+   comment */
+#+END_SRC
+
+** Hello World Example
+#+BEGIN_SRC cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello, World!" << endl;
+    return 0;
+}
+#+END_SRC
+
+- `cout` → Console output.  
+- `<<` → Insertion operator.  
+- `endl` → Line break.  
+
+** Input and Output
+- Basic:
+#+BEGIN_SRC cpp
+int x;
+cin >> x;
+cout << x;
+#+END_SRC
+
+- String (single word):
+#+BEGIN_SRC cpp
+string name;
+cin >> name;
+#+END_SRC
+
+- Sentence (full line):
+#+BEGIN_SRC cpp
+string sentence;
+getline(cin, sentence);
+#+END_SRC
+
+** Data Types
+| Data Type   | Example                 | Description                  |
+|-------------+-------------------------+------------------------------|
+| int         | int x = 42;             | Integer                      |
+| float       | float f = 3.14;         | Single-precision decimal     |
+| double      | double d = 3.14159;     | Double-precision decimal     |
+| char        | char c = 'A';           | Single character             |
+| string      | string s = "Hello";     | Text                         |
+| long        | long l = 123456;        | Large integer                |
+| long long   | long long ll = 123456;  | Very large integer           |
+| bool        | bool flag = true;       | Boolean (true/false)         |
+
+** Operators
+- Arithmetic: `+  -  *  /  %`  
+- Relational: `>  <  ==  !=  >=  <=`  
+- Logical: `&&  ||  !`  
+- Assignment: `=  +=  -=  *=  /=  %=`  
+
+** Conditional Statements
+
+*** if
+#+BEGIN_SRC cpp
+if (condition) {
+    // code
+}
+#+END_SRC
+
+*** if-else
+#+BEGIN_SRC cpp
+if (condition) {
+    // true block
+} else {
+    // false block
+}
+#+END_SRC
+
+*** Nested if-else
+#+BEGIN_SRC cpp
+if (age >= 18) {
+    if (hasLicense) {
+        cout << "You can drive";
+    } else {
+        cout << "Get a license first";
+    }
+} else {
+    cout << "Too young to drive";
+}
+#+END_SRC
+
+*** if-else-if Ladder
+#+BEGIN_SRC cpp
+if (marks >= 90) {
+    cout << "Grade A";
+} else if (marks >= 75) {
+    cout << "Grade B";
+} else {
+    cout << "Grade C";
+}
+#+END_SRC
+
+*** Switch
+#+BEGIN_SRC cpp
+switch (day) {
+    case 1: cout << "Monday"; break;
+    case 2: cout << "Tuesday"; break;
+    default: cout << "Invalid day";
+}
+#+END_SRC
